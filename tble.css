@@ -1,0 +1,27 @@
+   body {
+      margin: 0;
+      text-align: center;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    
+    .mobile-img {
+      display: none;
+    }
+
+    
+    @media (max-width: 700px) {
+      .desktop-img {
+        display: none;
+      }
+      .mobile-img {
+        display: inline;
+      }
+    }

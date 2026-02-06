@@ -1,0 +1,22 @@
+.hero {
+    background: url(/img/ChatGPT\ Image\ Oct\ 5\,\ 2025\,\ 11_52_07\ PM.png)no-repeat center center;
+    height: 100vh;
+    background-size: cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.well {
+    font-size: 50px;
+    font-weight: bold;
+    text-decoration: underline white;
+}
+
+ footer {
+      background: #2c2c2c;
+      color: white;
+      padding: 20px 0;
+    }
